@@ -70,7 +70,7 @@ CalHypso was originally developed by **J. V. Pérez-Peña, J. M. Azañón, and A
 
 This repository is maintained by **Jiaxi Wang** for academic reference and research purposes. The repository maintainer is not the original developer of CalHypso and does not claim ownership of the original software.
 
-The presence of the software in this repository does not imply that it has been released under an open-source license or that redistribution has been authorized by the original authors. Please respect the original authors' intellectual property rights and seek permission where necessary before redistributing or modifying the software.
+Please respect the original authors' intellectual property rights and seek permission where necessary before redistributing or modifying the software.
 
 ## Disclaimer
 
